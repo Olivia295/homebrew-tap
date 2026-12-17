@@ -1,6 +1,6 @@
 cask "keycord" do
-  version "1.0.0"
-  sha256 "a2d51b8478ca53659d2b9579ba6be0734b94c1311474ef6aef679b45752a4730"
+  version "1.1.0"
+  sha256 "d7e72365ae4b9841dfb264b78ab937603252504c1470dc00884ae7476940cd84"
 
   url "https://github.com/Olivia295/keycord/releases/download/v#{version}/Keycord-#{version}.dmg"
   name "Keycord"
